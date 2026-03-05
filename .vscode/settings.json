@@ -1,0 +1,26 @@
+{
+    "C_Cpp.default.configurationProvider": "ms-vscode.cpptools",
+    "files.associations": {
+        "*.h": "c",
+        "stm32f1xx_hal_conf.h": "c",
+        "stm32f1xx_hal.h": "c",
+        "main.h": "c"
+    },
+    "search.exclude": {
+        "**/build": true,
+        "**/Debug": true,
+        "**/Release": true,
+        "**/.vscode": true
+    },
+    "files.exclude": {
+        "**/.git": true,
+        "**/.svn": true,
+        "**/.hg": true,
+        "**/CVS": true,
+        "**/.DS_Store": true,
+        "**/Thumbs.db": true,
+        "**/build": true,
+        "**/Debug": true,
+        "**/Release": true
+    }
+}

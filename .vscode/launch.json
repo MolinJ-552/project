@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Cortex Debug",
+            "cwd": "${workspaceRoot}",
+            "executable": "${workspaceRoot}/MDK-ARM/F103ZET6/F103ZET6.axf",
+            "request": "launch",
+            "type": "cortex-debug",
+            "servertype": "jlink",
+            "device": "STM32F103ZE",
+            "interface": "swd",
+            "runToMain": true,
+            "svdFile": "${workspaceRoot}/Drivers/CMSIS/Device/ST/STM32F1xx/SVD/STM32F103xx.svd"
+        }
+    ]
+}

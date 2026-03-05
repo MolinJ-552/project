@@ -1,0 +1,14 @@
+DebugConfig/
+LST/
+OBJ/
+*.o
+*.d
+*.crf
+*.htm
+*.dep
+*.lnp
+*.sct
+*.map
+*.axf
+*.build_log.htm
+*.uvgui.*
