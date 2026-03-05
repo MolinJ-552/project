@@ -20,3 +20,9 @@ OBJ/
 *.hex
 *.map
 *.lock
+*.dbg
+*.iex
+
+
+*.uvgui.*
+*.uvguix.*

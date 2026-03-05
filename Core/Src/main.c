@@ -50,7 +50,7 @@ extern DMA_HandleTypeDef hdma_sdio; // SDIO DMA句柄
 #define SEL_HIGH() HAL_GPIO_WritePin(GPIOB, GPIO_PIN_12, GPIO_PIN_SET)
 
 /* USER CODE END PD */
-// 1234567
+
 /* Private macro -------------------------------------------------------------*/
 /* USER CODE BEGIN PM */
 
