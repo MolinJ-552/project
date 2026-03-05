@@ -12,3 +12,11 @@ OBJ/
 *.axf
 *.build_log.htm
 *.uvgui.*
+*.json
+*.log
+*.bak
+*.bin
+*.elf
+*.hex
+*.map
+*.lock

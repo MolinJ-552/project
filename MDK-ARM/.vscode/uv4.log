@@ -1,2 +1,8 @@
-Load "c:\\Users\\TEST03\\Desktop\\Ö÷¿ØÈí¼þ\\F103ZET6\\MDK-ARM\\F103ZET6\\F103ZET6.axf" 
-Erase Done.Programming Done.Verify OK.Flash Load finished at 15:08:08
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\Keil5\Keil_5.33\ARM\ARMCC\Bin'
+Build target 'F103ZET6'
+compiling main.c...
+linking...
+Program Size: Code=20472 RO-data=396 RW-data=44 ZI-data=30212  
+FromELF: creating hex file...
+".\F103ZET6\F103ZET6.axf" - 0 Error(s), 0 Warning(s).
+Build Time Elapsed:  00:00:03
